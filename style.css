@@ -1,0 +1,32 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(236, 233, 230);
+}
+h1{
+    color: blue;
+}
+form{
+    text-align: center;
+    max-width: 370px;
+    margin: auto;
+    background-color: rgb(247, 245, 242);
+    height: 300px;
+    padding: 25px;
+    border-radius: 10px;
+}
+#textbox{
+    width: 60%;
+}
+label{
+    
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button{
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: rgb(238, 166, 11);
+}
+button a:hover{
+    text-decoration: aliceblue;
+}
